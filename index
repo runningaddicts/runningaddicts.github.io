@@ -127,7 +127,7 @@ footer .pw img{height:13px;opacity:.85}
         <li>Imágenes listas para tus historias</li>
         <li>Acceso aprobado con tu clave de 4 dígitos</li>
       </ul>
-      <div class="go"><a class="btn" id="linkClub" href="URL_APP_CLUB">Entrar a la app del club
+      <div class="go"><a class="btn" id="linkClub" href="https://script.google.com/macros/s/AKfycbzEjcw0fpH3FdHwRPpL-TEvhEdh9ouL9TRqQoJpWOnIAZGVD2JQBgsiv2f3gwUMf_Jx/exec">Entrar a la app del club
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
     </div>
     <div class="app rv">
@@ -138,7 +138,7 @@ footer .pw img{height:13px;opacity:.85}
         <li>Sincronizado con Garmin</li>
         <li>Hoy en piloto privado</li>
       </ul>
-      <div class="go"><a class="btn" id="linkRv" href="URL_APP_RUNNERVERSE">Entrar a RUNNERVERSE
+      <div class="go"><a class="btn" id="linkRv" href="https://script.google.com/macros/s/AKfycbx7a0pdiYuWjnysFiovHzZbdj8aLR6m6ULi_tox6NL75OPkeoCJ9FYXDZOY5g8W_onStA/exec">Entrar a RUNNERVERSE
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
         <p class="lock">Acceso privado con cuenta autorizada.</p></div>
     </div>
