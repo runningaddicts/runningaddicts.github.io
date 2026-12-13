@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>Running Addicts · Club de running en Cartagena</title>
+<meta name="description" content="Running Addicts: club de running en Cartagena. Salimos a las 5:00 a. m., rutas de 8 a 10 km y grupos para todos los niveles.">
+<meta name="theme-color" content="#0B0B0C">
+<meta property="og:title" content="Running Addicts · Cartagena">
+<meta property="og:description" content="Salimos a las 5:00 a. m. Rutas de 8 a 10 km. Grupos para todos los niveles.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;800&family=Barlow+Condensed:ital,wght@1,800&family=Unbounded:wght@700;900&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#0B0B0C;--card:#151517;--line:rgba(255,255,255,.10);--mute:#92979E;--txt:#F5F5F5;--acc:#FF3B30}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth}
+body{background:var(--ink);color:var(--txt);font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased;line-height:1.55}
+a{color:inherit;text-decoration:none}
+.wrap{max-width:1120px;margin:0 auto;padding:0 24px}
+.ey{font-size:11px;font-weight:800;letter-spacing:.24em;text-transform:uppercase;color:var(--mute)}
+/* barra */
+nav{position:fixed;top:0;left:0;right:0;z-index:10;backdrop-filter:blur(14px);-webkit-backdrop-filter:blur(14px);background:rgba(11,11,12,.6);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;padding-top:env(safe-area-inset-top)}
+.wm{font-family:Unbounded,sans-serif;font-weight:900;font-size:15px;letter-spacing:.02em}
+.wm i{font-style:normal;color:var(--acc)}
+.navl{display:flex;gap:22px;align-items:center;font-size:13px;font-weight:600;color:#C9CCD1}
+.navl a:hover{color:#fff}
+.pill{border:1px solid var(--line);border-radius:999px;padding:8px 14px}
+/* héroe */
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;overflow:hidden;padding:120px 0 72px}
+.hero:before{content:"";position:absolute;inset:0;background:radial-gradient(900px 520px at 82% 18%,rgba(255,59,48,.22),transparent 60%),radial-gradient(700px 500px at 10% 90%,rgba(255,255,255,.06),transparent 60%)}
+.ghost{position:absolute;right:-2vw;top:12vh;font-family:"Barlow Condensed",sans-serif;font-style:italic;font-weight:800;font-size:min(46vw,560px);line-height:.8;color:transparent;-webkit-text-stroke:1px rgba(255,255,255,.07);letter-spacing:-.04em;user-select:none;pointer-events:none}
+.hero .wrap{position:relative;width:100%}
+h1{font-family:Unbounded,sans-serif;font-weight:900;font-size:clamp(46px,10.5vw,132px);line-height:.92;letter-spacing:-.035em;margin:18px 0 22px}
+h1 span{display:block}
+.lead{max-width:560px;font-size:clamp(16px,2vw,19px);color:#C9CCD1}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:34px}
+.btn{display:inline-flex;align-items:center;gap:10px;height:54px;padding:0 24px;border-radius:14px;font-weight:800;font-size:15px;transition:transform .15s,background .15s}
+.btn:active{transform:scale(.98)}
+.btn.p{background:#fff;color:var(--ink)}.btn.p:hover{background:#E9E9E9}
+.btn.s{border:1px solid rgba(255,255,255,.22);color:#fff}.btn.s:hover{background:rgba(255,255,255,.06)}
+.btn svg{width:18px;height:18px}
+.meta{display:flex;gap:28px;flex-wrap:wrap;margin-top:56px;padding-top:24px;border-top:1px solid var(--line)}
+.meta div b{display:block;font-family:"Barlow Condensed",sans-serif;font-style:italic;font-weight:800;font-size:40px;line-height:1}
+.meta div span{font-size:12px;color:var(--mute);font-weight:600;letter-spacing:.06em;text-transform:uppercase}
+/* secciones */
+section{padding:110px 0;border-top:1px solid var(--line)}
+h2{font-family:Unbounded,sans-serif;font-weight:900;font-size:clamp(30px,5vw,56px);line-height:1;letter-spacing:-.03em;margin:14px 0 18px;max-width:780px}
+.sub{color:#B9BCC0;max-width:620px;font-size:17px}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:48px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:28px;min-height:220px;display:flex;flex-direction:column}
+.card .n{font-family:"Barlow Condensed",sans-serif;font-style:italic;font-weight:800;font-size:64px;line-height:.9;letter-spacing:-.02em}
+.card .n small{font-size:22px;margin-left:4px;color:var(--mute)}
+.card h3{font-size:17px;margin-top:auto;padding-top:22px}
+.card p{color:var(--mute);font-size:14.5px;margin-top:6px}
+/* apps */
+.apps{display:grid;grid-template-columns:1.25fr 1fr;gap:14px;margin-top:48px}
+.app{border-radius:24px;padding:34px;display:flex;flex-direction:column;min-height:360px;position:relative;overflow:hidden}
+.app.club{background:linear-gradient(160deg,#FF3B30 0%,#C4170E 100%)}
+.app.rv{background:var(--card);border:1px solid var(--line)}
+.app .ey{color:rgba(255,255,255,.75)}
+.app.rv .ey{color:var(--mute)}
+.app h3{font-family:Unbounded,sans-serif;font-weight:900;font-size:clamp(26px,3.4vw,38px);line-height:1;letter-spacing:-.02em;margin:14px 0 14px}
+.app ul{list-style:none;padding:0;margin:4px 0 28px;display:grid;gap:8px;font-size:15px}
+.app ul li{padding-left:18px;position:relative}
+.app ul li:before{content:"";position:absolute;left:0;top:.62em;width:8px;height:2px;background:currentColor;opacity:.7}
+.app .go{margin-top:auto}
+.app.club .btn{background:#0B0B0C;color:#fff}
+.app.rv .btn{background:#fff;color:var(--ink)}
+.lock{font-size:12px;color:var(--mute);margin-top:12px}
+.rvlogo{height:16px;opacity:.95}
+/* pie */
+footer{padding:56px 0 calc(48px + env(safe-area-inset-bottom));border-top:1px solid var(--line);color:var(--mute);font-size:13px}
+footer .wrap{display:flex;justify-content:space-between;align-items:center;gap:20px;flex-wrap:wrap}
+footer .pw{display:flex;align-items:center;gap:10px;font-size:11px;letter-spacing:.18em;text-transform:uppercase;font-weight:800}
+footer .pw img{height:13px;opacity:.85}
+@media(max-width:820px){.grid{grid-template-columns:1fr}.apps{grid-template-columns:1fr}.navl a:not(.pill){display:none}.card{min-height:0}.app{min-height:0}section{padding:84px 0}.meta{gap:22px}.meta div b{font-size:34px}}
+</style>
+</head>
+<body>
+
+<nav><div class="wrap">
+  <a class="wm" href="#">RUNNING ADDICTS<i>.</i></a>
+  <div class="navl"><a href="#club">El club</a><a href="#apps">Apps</a><a class="pill" href="#apps">Entrar</a></div>
+</div></nav>
+
+<header class="hero">
+  <div class="ghost" aria-hidden="true">5:00</div>
+  <div class="wrap">
+    <div class="ey">Club de running · Cartagena</div>
+    <h1><span>RUNNING</span><span>ADDICTS</span></h1>
+    <p class="lead">Mientras la ciudad duerme, nosotros ya vamos por el kilómetro cinco. Una comunidad que corre junta, se cuida y se empuja a ser mejor cada semana.</p>
+    <div class="cta">
+      <a class="btn p" href="#apps">Entrar a la app del club
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+      <a class="btn s" href="#club">Cómo corremos</a>
+    </div>
+    <div class="meta">
+      <div><b>5:00</b><span>a. m. salida</span></div>
+      <div><b>8–10</b><span>km por ruta</span></div>
+      <div><b>Todos</b><span>los niveles</span></div>
+    </div>
+  </div>
+</header>
+
+<section id="club"><div class="wrap">
+  <div class="ey">El club</div>
+  <h2>Correr temprano es una decisión. Hacerlo juntos la vuelve hábito.</h2>
+  <p class="sub">No importa tu ritmo: hay un grupo para ti y alguien que te acompaña hasta el final de la ruta.</p>
+  <div class="grid">
+    <div class="card"><div class="n">5:00<small>a. m.</small></div><h3>Salimos antes del sol</h3><p>Para ganarle al calor de Cartagena y llegar a tiempo a todo lo demás.</p></div>
+    <div class="card"><div class="n">8–10<small>km</small></div><h3>Rutas que construyen</h3><p>Distancias pensadas para sumar constancia semana tras semana, sin lesionarse.</p></div>
+    <div class="card"><div class="n">5:45<small>/km</small></div><h3>Grupos por niveles</h3><p>Con pacers que marcan el ritmo para que nadie corra solo.</p></div>
+  </div>
+</div></section>
+
+<section id="apps"><div class="wrap">
+  <div class="ey">Apps</div>
+  <h2>Tus kilómetros también cuentan para el grupo.</h2>
+  <div class="apps">
+    <div class="app club">
+      <div class="ey">App del club</div>
+      <h3>Running Addicts</h3>
+      <ul>
+        <li>Publica lo que corres, con o sin reloj</li>
+        <li>Tus kilómetros de la semana y los del grupo</li>
+        <li>Imágenes listas para tus historias</li>
+        <li>Acceso aprobado con tu clave de 4 dígitos</li>
+      </ul>
+      <div class="go"><a class="btn" id="linkClub" href="URL_APP_CLUB">Entrar a la app del club
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></div>
+    </div>
+    <div class="app rv">
+      <div class="ey">Plataforma de entrenamiento</div>
+      <h3><img class="rvlogo" src="data:image/png;base64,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" alt="RUNNERVERSE" style="height:22px"></h3>
+      <ul>
+        <li>Plan, análisis y coach para preparar una maratón</li>
+        <li>Sincronizado con Garmin</li>
+        <li>Hoy en piloto privado</li>
+      </ul>
+      <div class="go"><a class="btn" id="linkRv" href="URL_APP_RUNNERVERSE">Entrar a RUNNERVERSE
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <p class="lock">Acceso privado con cuenta autorizada.</p></div>
+    </div>
+  </div>
+</div></section>
+
+<footer><div class="wrap">
+  <div>Running Addicts · Cartagena, Colombia · <span id="yr"></span></div>
+  <div class="pw">Powered by <img src="data:image/png;base64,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" alt="RUNNERVERSE"></div>
+</div></footer>
+
+<script>
+document.getElementById('yr').textContent=new Date().getFullYear();
+</script>
+</body>
+</html>
